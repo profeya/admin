@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Admin - EasyClass</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="admin.css">
+    
+    <script type="importmap">
+    {
+      "imports": {
+        "@supabase/supabase-js": "https://cdn.jsdelivr.net/npm/@supabase/supabase-js/+esm"
+      }
+    }
+    </script>
+    <script type="module" src="admin.js"></script>
+</head>
+<body>
+
+    <div class="admin-container">
+        <h1>Panel de Administrador - EasyClass</h1>
+        <p>Revisa las citas agendadas y contacta a los clientes.</p>
+
+        <section class="admin-section">
+            <h2>📅 Agenda Pendiente</h2>
+            <div id="agenda-container" class="data-list">
+                <div class="loading">Cargando citas...</div>
+            </div>
+        </section>
+
+        <section class="admin-section">
+            <h2>💬 Historial de Clientes (Chats)</h2>
+            <div id="chats-container" class="data-list">
+                <div class="loading">Cargando clientes...</div>
+            </div>
+        </section>
+
+    </div>
+
+</body>
+</html>
